@@ -1,4 +1,4 @@
-Idee
+Idee:
 CookBook ist eine kleine Spiel-App, bei der man einfache Gerichte unter einem festen Budget einkaufen und „kochen“ muss.
 In jedem Level bekommt man:
 ein Gericht
@@ -7,7 +7,7 @@ ein festes Budget
 Ziel ist es, alle Zutaten möglichst günstig einzukaufen und dabei innerhalb des Budgets zu bleiben.
 Je nachdem, wie viel Geld am Ende übrig bleibt, erhält man 1–3 Sterne.
 
-Aktueller Stand
+Aktueller Stand:
 Die App ist funktional umgesetzt:
 Mehrere Level sind spielbar
 Zutaten können im Shop ausgewählt werden
